@@ -7,6 +7,44 @@
   "client": [
     {
       "client_info": {
+        "mobilesdk_app_id": "1:765471394802:android:699e89ff00095282f6f96b",
+        "android_client_info": {
+          "package_name": "com.crescentcafe.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYuM1QGbK9eV3unG3gLyxPINzHrEAkRIk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:765471394802:android:0092870cd9d783c2f6f96b",
+        "android_client_info": {
+          "package_name": "com.crescentcafe.app.admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYuM1QGbK9eV3unG3gLyxPINzHrEAkRIk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
         "mobilesdk_app_id": "1:765471394802:android:619f9526254faa74f6f96b",
         "android_client_info": {
           "package_name": "com.crescentcafe.app.admin.debug"
@@ -29,6 +67,25 @@
         "mobilesdk_app_id": "1:765471394802:android:8bbc2693f3314fe8f6f96b",
         "android_client_info": {
           "package_name": "com.crescentcafe.app.debug"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYuM1QGbK9eV3unG3gLyxPINzHrEAkRIk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:765471394802:android:78bf894ae45fc11ff6f96b",
+        "android_client_info": {
+          "package_name": "com.crescentcafe.app.rider"
         }
       },
       "oauth_client": [],
