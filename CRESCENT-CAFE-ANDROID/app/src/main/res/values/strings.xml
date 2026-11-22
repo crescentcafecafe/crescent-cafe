@@ -1,0 +1,17 @@
+<resources>
+    <string name="offline_title">You are offline</string>
+    <string name="offline_body">Check your internet connection and try again.</string>
+    <string name="retry">Retry</string>
+    <string name="ch_new_orders">New orders</string>
+    <string name="ch_order_updates">Order updates</string>
+    <string name="ch_messages">Messages</string>
+    <string name="ch_delivery">Delivery updates</string>
+    <string name="ch_general">General</string>
+    <string name="ch_promotions">Offers and promotions</string>
+    <string name="ch_payments">Payments and refunds</string>
+    <string name="alarm_accept">Accept</string>
+    <string name="alarm_reject">Reject</string>
+    <string name="ch_alarm_service">Order alarm status</string>
+    <string name="alarm_silence">Silence</string>
+    <string name="alarm_open">Open</string>
+</resources>

@@ -1,0 +1,6 @@
+<resources>
+    <!-- Customer app only: cream like the website. Admin and rider keep the dark colours from src/main. -->
+    <color name="cc_bg">#FFF8EC</color>
+    <color name="cc_gold">#B9760F</color>
+    <color name="cc_text">#23170F</color>
+</resources>

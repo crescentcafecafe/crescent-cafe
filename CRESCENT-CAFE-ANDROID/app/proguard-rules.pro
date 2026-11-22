@@ -1,0 +1,2 @@
+-keep class com.crescentcafe.app.** { *; }
+-keepattributes SourceFile,LineNumberTable
